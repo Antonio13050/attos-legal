@@ -162,7 +162,7 @@ const LANDINGS = [
       'Meta de água calculada pelo seu peso',
       'Também monta seu treino, registra cada série e mostra sua evolução',
     ],
-    note: 'Para Android. Registrar treinos é grátis para sempre.',
+    note: 'No Google Play, para Android. Registrar treinos é grátis para sempre.',
   },
   {
     file: 'treino.html',
@@ -176,9 +176,42 @@ const LANDINGS = [
     ticks: [
       'Responda 6 perguntas e receba uma divisão para o seu objetivo',
       'Carga e repetições da última vez ao lado de cada série',
-      'Constância, volume, recordes e 1RM estimado a partir do que você registrou',
+      'Constância, volume e recordes a partir do que você registrou',
+      'Fotografe a ficha de papel da academia e o Coach IA monta o treino; 5 mensagens por dia no plano grátis',
     ],
-    note: 'Para Android. Registrar treinos é grátis para sempre.',
+    note: 'No Google Play, para Android. Registrar treinos é grátis para sempre.',
+  },
+  {
+    file: 'segunda.html',
+    shot: 'coach-workout',
+    shotAlt: 'Tela do Coach IA do Attos: um treino montado na conversa, com os exercícios e o botão Salvar em Meus treinos',
+    referrer: 'utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dlancamento%26utm_content%3Dcarrossel-segunda',
+    title: 'Segunda eu volto — Attos',
+    desc: 'Conte ao Coach IA do Attos há quanto tempo você parou e receba um treino para recomeçar. Para Android.',
+    h1: 'Agora a segunda<br><b>já tem treino</b>',
+    lead: 'Conte ao Coach IA há quanto tempo você parou e receba um treino para recomeçar.',
+    ticks: [
+      'O treino vai para o app com um toque',
+      'Carga e repetições da última vez ao lado de cada série',
+      'Coach IA: 5 mensagens por dia no plano grátis. Ele pode errar, então confira as sugestões',
+    ],
+    note: 'No Google Play, para Android. Registrar treinos é grátis para sempre.',
+  },
+  {
+    file: 'ficha.html',
+    shot: 'coach-workout',
+    shotAlt: 'Tela do Coach IA do Attos: um treino montado na conversa, com os exercícios e o botão Salvar em Meus treinos',
+    referrer: 'utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dlancamento%26utm_content%3Dcarrossel-ficha',
+    title: 'Sua ficha já fez aniversário — Attos',
+    desc: 'Peça uma ficha nova ao Coach IA do Attos e salve no app. Para Android.',
+    h1: 'Sopra a vela.<br><b>Troca a ficha.</b>',
+    lead: 'Peça uma ficha nova ao Coach IA e salve no app.',
+    ticks: [
+      'O treino vai para o app com um toque',
+      'Carga e repetições da última vez ao lado de cada série',
+      'Coach IA: 5 mensagens por dia no plano grátis. Ele pode errar, então confira as sugestões',
+    ],
+    note: 'No Google Play, para Android. Registrar treinos é grátis para sempre.',
   },
 ];
 
@@ -210,17 +243,20 @@ function landingPage(d) {
     <a class="brand" href="./"><img src="assets/favicon.svg" alt="" width="32" height="32"><span>Attos</span></a>
     <h1>${d.h1}</h1>
     <p class="lead">${d.lead}</p>
-    <a class="btn land-btn" href="${store}" rel="noopener">${ICON.play}Baixar no Google Play</a>
+    <a class="btn land-btn" href="${store}" rel="noopener">${ICON.play}Baixar grátis</a>
     <p class="land-note">${d.note}</p>
-    <ul class="ticks">${d.ticks.map((t) => `<li>${t}</li>`).join('')}</ul>
   </div>
   ${phone(lang, d.shot, d.shotAlt, { eager: true })}
+  <div class="land-more">
+    <ul class="ticks">${d.ticks.map((t) => `<li>${t}</li>`).join('')}</ul>
+    <a class="btn land-btn land-btn-end" href="${store}" rel="noopener">${ICON.play}Baixar grátis</a>
+  </div>
 </main>
 <footer class="land-foot">
   <small>Tela do app com dados de demonstração. ${c.foot.disclaimer}</small>
   <small><a href="privacy">${c.legal.privacy.short}</a> · <a href="terms">${c.legal.terms.short}</a> · <a href="mailto:${SITE.support}">${c.foot.contact}</a></small>
 </footer>
-<script>document.querySelector('.land-btn').addEventListener('click',function(){try{navigator.sendBeacon('https://api.attosfit.com/v1/store-tap',JSON.stringify({page:'${d.file.replace('.html', '')}'}))}catch(e){}});</script>
+<script>document.querySelectorAll('.land-btn').forEach(function(b){b.addEventListener('click',function(){try{navigator.sendBeacon('https://api.attosfit.com/v1/store-tap',JSON.stringify({page:'${d.file.replace('.html', '')}'}))}catch(e){}})});</script>
 </body>
 </html>
 `;
