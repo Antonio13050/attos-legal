@@ -215,6 +215,36 @@ const LANDINGS = [
   },
 ];
 
+/**
+ * Links curtos para bios e posts: attosfit.com/<caminho> redireciona para a loja já com a origem marcada.
+ * O build grava a lista em _redirects, que a Cloudflare aplica antes de procurar a página.
+ * Conteúdo novo: acrescente uma linha "<rede>-<conteúdo>" e publique o site.
+ * Depois de publicado, não mude o caminho nem a origem de um link: os posts antigos dependem deles.
+ */
+const SHORT_LINKS = [
+  // [caminho, utm_source, utm_medium, utm_campaign, utm_content]
+  ['instagram', 'instagram', 'bio', 'perfil'],
+  ['facebook', 'facebook', 'pagina', 'perfil'],
+  ['tiktok', 'tiktok', 'bio', 'perfil'],
+  ['threads', 'threads', 'bio', 'perfil'],
+  ['threads-ficha', 'threads', 'post', 'perfil', 'video-ficha'],
+  ['youtube', 'youtube', 'canal', 'perfil'],
+  ['youtube-ficha', 'youtube', 'short', 'perfil', 'video-ficha'],
+];
+
+function redirectsFile() {
+  const taken = new Set([...PAGES, ...LANDINGS.map((d) => d.file)].map(route));
+  const lines = SHORT_LINKS.map(([slug, source, medium, campaign, content]) => {
+    if (!/^[a-z0-9-]+$/.test(slug) || taken.has(slug)) throw new Error(`Link curto inválido ou repetido: ${slug}`);
+    taken.add(slug);
+    const referrer = new URLSearchParams({ utm_source: source, utm_medium: medium, utm_campaign: campaign, ...(content ? { utm_content: content } : {}) });
+    const store = `https://play.google.com/store/apps/details?id=com.attos.app&referrer=${encodeURIComponent(referrer.toString())}`;
+    // Com e sem barra no fim: sem a segunda linha, attosfit.com/youtube/ cairia na página 404
+    return `/${slug} ${store} 302\n/${slug}/ ${store} 302`;
+  });
+  return `# Gerado por build.mjs a partir de SHORT_LINKS: não edite à mão\n${lines.join('\n')}\n`;
+}
+
 function landingPage(d) {
   const lang = LANGS[0];
   const c = lang.content;
@@ -458,6 +488,7 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(out, 'terms.html'), docPage(lang, 'terms.html', L.terms));
 }
 for (const d of LANDINGS) fs.writeFileSync(path.join(ROOT, d.file), landingPage(d));
+fs.writeFileSync(path.join(ROOT, '_redirects'), redirectsFile());
 fs.writeFileSync(path.join(ROOT, '404.html'), shell(LANGS[0], '404.html', {
   title: 'Página não encontrada — Attos',
   desc: 'Página não encontrada.',
