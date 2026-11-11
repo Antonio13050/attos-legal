@@ -1,6 +1,6 @@
 export default {
   app: 'App: Attos',
-  updated: 'Last updated: November 3, 2026',
+  updated: 'Last updated: November 11, 2026',
   contactTitle: 'Contact',
   supportLabel: 'Support and general questions',
   privacyLabel: 'Privacy and data protection officer (LGPD)',
@@ -57,6 +57,7 @@ export default {
             '<b>Conversations with AI Coach:</b> the messages you send and the photos of workout sheets you attach.',
             '<b>Subscription data:</b> if you subscribe to Attos PRO, the subscription status and a purchase identifier. We do not receive or store your card details.',
             '<b>Install source:</b> when Google Play provides it, which link or campaign the app was downloaded from (for example, “Instagram”) and the date. This is an anonymous count: it does not include your name, your account or a device identifier.',
+            '<b>App usage, as an anonymous count:</b> when you finish the first setup, see the Attos PRO screen or start a purchase, the app sends our server only the name of that step and the install source. The server adds these up in daily counters, with no name, account, email, IP address or device identifier, so they cannot be linked to you.',
           ],
         ],
       },
@@ -79,7 +80,7 @@ export default {
           [
             '<b>Google Firebase (Google):</b> sign-in with your Google account and the cloud database, used only if you sign in with Google.',
             '<b>Artificial intelligence providers (OpenRouter and Google Gemini):</b> when you use AI Coach or the AI diet adjustment, your message is sent to the provider together with the context of your profile: first name, age, weight, height, goal, level, training place, pain areas you reported, dietary preferences, supplements you added, diet targets, water intake and a summary of your recent workouts. Photos of workout sheets you attach are also sent to be read. We do not send your email, password or payment data.',
-            '<b>Cloudflare:</b> hosts the AI Coach server, which messages pass through before reaching the AI provider. It stores the daily message counter, the answers you report, the anonymous count of install sources and of taps on the download button of the site’s ad pages, and technical records of AI requests (model, time and error, without the content of your messages).',
+            '<b>Cloudflare:</b> hosts the AI Coach server, which messages pass through before reaching the AI provider. It stores the AI Coach message and photo-reading counters, linked to your Google account or to a random code the app creates at install (and, without an account, to the IP address, for that day only), used to apply the free plan limits; the app usage counters described in section 2; the answers you report, the anonymous count of install sources and of taps on the download button of the site’s ad pages, and technical records of AI requests (model, time and error, without the content of your messages).',
             '<b>Google Play and RevenueCat:</b> they process the Attos PRO subscription and tell the app whether it is active.',
           ],
           'These providers may process data on servers outside Brazil, under their own privacy policies and the safeguards the LGPD sets for international transfers.',
@@ -101,6 +102,7 @@ export default {
         h: '6. How long we keep it',
         body: [
           'We keep your data for as long as you use the app. When you delete your account, the data on the device and the cloud copy are permanently erased. Data sent to AI providers to answer a message follows those providers’ retention periods.',
+          'Daily message counters are deleted after 90 days. The record that the free sheet reading has been used is kept for as long as the account or the install exists, to prevent repeated use.',
         ],
       },
       {
@@ -190,10 +192,11 @@ export default {
       {
         h: '5. Attos PRO subscription',
         body: [
-          'Attos has a free version, with the essential features, and a paid subscription, Attos PRO, which unlocks unlimited AI Coach messages and an AI-adjusted diet.',
+          'Attos has a free version, with the essential features, and a paid subscription, Attos PRO, which expands AI Coach usage, up to the limits shown on the Attos PRO screen, and unlocks an AI-adjusted diet.',
           [
             '<b>Payment:</b> the purchase is processed by Google Play’s billing system. We do not receive your card details.',
             '<b>Price:</b> the price of the monthly and yearly plans is shown in the app before you buy, according to your country’s store.',
+            '<b>Free trial:</b> when offered, anyone who has never subscribed to Attos PRO can use it free for 7 days. When the trial ends, the subscription is charged automatically at the price of the chosen plan, unless it is cancelled on Google Play before then.',
             '<b>Automatic renewal:</b> the subscription renews at the end of each period until it is cancelled.',
             '<b>Cancellation and refunds:</b> you can cancel any time in the subscriptions section of your Google Play account. Refund requests and withdrawal rights follow Google Play’s rules and the applicable law.',
           ],

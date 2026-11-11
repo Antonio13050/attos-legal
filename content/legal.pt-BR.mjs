@@ -1,6 +1,6 @@
 export default {
   app: 'Aplicativo: Attos',
-  updated: 'Última atualização: 3 de novembro de 2026',
+  updated: 'Última atualização: 11 de novembro de 2026',
   contactTitle: 'Contato',
   supportLabel: 'Suporte e dúvidas gerais',
   privacyLabel: 'Privacidade e encarregado (LGPD)',
@@ -54,6 +54,7 @@ export default {
             '<b>Conversas com o Coach IA:</b> as mensagens que você envia e as fotos de fichas de treino que você anexa.',
             '<b>Dados de assinatura:</b> se você assinar o Attos PRO, o estado da assinatura e um identificador da compra. Não recebemos nem guardamos dados do seu cartão.',
             '<b>Origem da instalação:</b> quando o Google Play informa, de qual link ou campanha o app foi baixado (por exemplo, “Instagram”) e a data. É uma contagem anônima: não inclui seu nome, sua conta nem um identificador do aparelho.',
+            '<b>Uso do app, em contagem anônima:</b> quando você conclui o primeiro acesso, vê a tela do Attos PRO ou inicia uma compra, o app envia ao nosso servidor só o nome desse passo e a origem da instalação. O servidor soma esses avisos em contadores por dia, sem nome, conta, e-mail, IP ou identificador do aparelho, e por isso não é possível ligá-los a você.',
           ],
         ],
       },
@@ -76,7 +77,7 @@ export default {
           [
             '<b>Google Firebase (Google):</b> login com a conta Google e banco de dados na nuvem, usados somente se você entrar com o Google.',
             '<b>Provedores de inteligência artificial (OpenRouter e Google Gemini):</b> quando você usa o Coach IA ou o ajuste de dieta com IA, sua mensagem segue para o provedor junto com o contexto da sua ficha: primeiro nome, idade, peso, altura, objetivo, nível, local de treino, dores informadas, preferências alimentares, suplementos cadastrados, metas da dieta, consumo de água e um resumo dos treinos recentes. Fotos de fichas que você anexar também são enviadas para leitura. Não enviamos e-mail, senha nem dados de pagamento.',
-            '<b>Cloudflare:</b> hospeda o servidor do Coach IA, por onde as mensagens passam antes de chegar ao provedor de IA. Nele ficam o contador diário de mensagens, as respostas que você reportar, a contagem anônima da origem das instalações e dos toques no botão de download das páginas de anúncio do site, e registros técnicos dos pedidos à IA (modelo, tempo e erro, sem o conteúdo das mensagens).',
+            '<b>Cloudflare:</b> hospeda o servidor do Coach IA, por onde as mensagens passam antes de chegar ao provedor de IA. Nele ficam os contadores de mensagens e de leituras de foto do Coach IA, ligados à sua conta Google ou a um código aleatório criado pelo app na instalação (e, sem conta, ao endereço IP, só pelo dia), usados para aplicar os limites do plano grátis; os contadores de uso do app descritos na seção 2; as respostas que você reportar, a contagem anônima da origem das instalações e dos toques no botão de download das páginas de anúncio do site, e registros técnicos dos pedidos à IA (modelo, tempo e erro, sem o conteúdo das mensagens).',
             '<b>Google Play e RevenueCat:</b> processam a assinatura do Attos PRO e informam ao app se ela está ativa.',
           ],
           'Esses fornecedores podem tratar dados em servidores fora do Brasil, seguindo as próprias políticas de privacidade e as salvaguardas previstas na LGPD para transferência internacional.',
@@ -98,6 +99,7 @@ export default {
         h: '6. Por quanto tempo guardamos',
         body: [
           'Guardamos seus dados enquanto você usar o app. Ao excluir a conta, os dados do aparelho e a cópia na nuvem são apagados de forma definitiva. Dados enviados aos provedores de IA para responder a uma mensagem seguem os prazos de retenção desses provedores.',
+          'Os contadores de mensagens do dia são apagados depois de 90 dias. O registro de que a leitura grátis da ficha já foi usada fica guardado enquanto existir a conta ou a instalação, para impedir o uso repetido.',
         ],
       },
       {
@@ -187,10 +189,11 @@ export default {
       {
         h: '5. Assinatura Attos PRO',
         body: [
-          'O Attos tem uma versão gratuita, com as funções essenciais, e uma assinatura paga, o Attos PRO, que libera mensagens ilimitadas com o Coach IA e a dieta ajustada pela IA.',
+          'O Attos tem uma versão gratuita, com as funções essenciais, e uma assinatura paga, o Attos PRO, que amplia o uso do Coach IA, até os limites informados na tela do Attos PRO, e libera a dieta ajustada pela IA.',
           [
             '<b>Pagamento:</b> a compra é processada pelo sistema de cobrança do Google Play. Não recebemos os dados do seu cartão.',
             '<b>Preço:</b> o valor dos planos mensal e anual é exibido no aplicativo antes da compra, conforme a loja do seu país.',
+            '<b>Teste grátis:</b> quando oferecido, quem nunca assinou o Attos PRO pode usá-lo grátis por 7 dias. Ao fim do teste, a assinatura passa a ser cobrada automaticamente pelo valor do plano escolhido, a menos que seja cancelada no Google Play antes disso.',
             '<b>Renovação automática:</b> a assinatura renova ao fim de cada período, até ser cancelada.',
             '<b>Cancelamento e reembolso:</b> você cancela quando quiser, nas assinaturas da sua conta do Google Play. Pedidos de reembolso e direito de arrependimento seguem as regras do Google Play e a legislação aplicável.',
           ],
