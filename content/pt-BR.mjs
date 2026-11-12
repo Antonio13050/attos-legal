@@ -15,7 +15,7 @@ export default {
     desc: 'Registre seus treinos de musculação, acompanhe cargas e recordes, cuide da dieta e da água e tire dúvidas com o Coach IA. Em português, espanhol e inglês.',
     eyebrow: 'App de treino para Android',
     h1: 'Seu treino na mão, do aquecimento ao recorde.',
-    lead: 'O Attos monta seus treinos a partir de seis perguntas, registra cada série na academia e mostra sua evolução. Registrar treinos é grátis, para sempre.',
+    lead: 'O Attos monta seus treinos a partir de seis perguntas, registra cada série na academia e mostra sua evolução. Registrar treinos é grátis.',
     ctaGuide: 'Ver como funciona',
     facts: [['101', 'exercícios com instruções'], ['3', 'idiomas: português, espanhol e inglês'], ['R$ 0', 'para registrar treinos']],
     featuresTitle: 'Feito para o que acontece dentro da academia',
@@ -37,7 +37,7 @@ export default {
         chapter: 'coach', shot: 'coach-workout', more: 'Como usar o Coach IA',
         title: 'Um coach que conhece a sua ficha',
         text: 'O Coach IA responde dúvidas de treino e de alimentação levando em conta seu objetivo, seu nível e suas limitações. E monta treinos que entram no app com um toque.',
-        ticks: ['Peça um treino por escrito e salve em Meus treinos', 'Fotografe a ficha de papel da academia e deixe a IA digitalizar', '5 mensagens por dia no plano grátis'],
+        ticks: ['Peça um treino por escrito e salve em Meus treinos', 'Fotografe a ficha de papel da academia e deixe a IA digitalizar', 'No plano grátis: 1 mensagem por dia e a primeira leitura da ficha'],
       },
       {
         chapter: 'nutrition', shot: 'diet', more: 'Como usar a Nutrição',
@@ -64,20 +64,21 @@ export default {
     ],
     plans: {
       title: 'Grátis e Attos PRO',
-      lead: 'Registrar treinos continua grátis para sempre. O PRO libera o Coach IA sem limite e a dieta ajustada pela IA.',
+      lead: 'Registrar treinos é grátis. O PRO dá até 30 mensagens por dia com o Coach IA, a leitura de cada ficha nova (até 3 fotos por dia) e a dieta ajustada pela IA.',
       cols: ['Recurso', 'Grátis', 'PRO'], yes: 'incluído', no: 'não incluído',
       rows: [
         ['Registrar treinos', true, true],
         ['Recordes, 1RM e evolução', true, true],
         ['Backup na nuvem', true, true],
-        ['Coach IA', '5 por dia', 'ilimitado'],
+        ['Coach IA', '1 por dia', '30 por dia'],
+        ['Leitura da ficha por foto', 'a 1ª', '3 por dia'],
         ['Dieta ajustada pela IA', false, true],
       ],
       note: 'O preço do plano mensal e do anual aparece no app, vindo do Google Play. A assinatura renova automaticamente e pode ser cancelada quando você quiser, no Google Play.',
     },
     faqTitle: 'Perguntas frequentes',
     faq: [
-      ['O Attos é gratuito?', 'Sim. Criar treinos, registrar séries, ver histórico, recordes, conquistas e usar o backup na nuvem é grátis. O plano Attos PRO é opcional e libera o Coach IA sem limite de mensagens e a dieta ajustada pela IA.'],
+      ['O Attos é gratuito?', 'Sim. Criar treinos, registrar séries, ver histórico, recordes, conquistas e usar o backup na nuvem é grátis. A primeira leitura da ficha por foto também. O Attos PRO é opcional: até 30 mensagens por dia com o Coach IA, a leitura de cada ficha nova (até 3 fotos por dia) e a dieta ajustada pela IA. Quem nunca assinou tem 7 dias grátis.'],
       ['Preciso criar uma conta?', 'Não. Você pode começar sem conta e seus dados ficam salvos no aparelho. Entrar com o Google serve para ter backup na nuvem e recuperar tudo ao trocar de celular.'],
       ['Funciona sem internet?', 'Registrar treinos, água, dieta e suplementos funciona sem internet. O Coach IA, o backup na nuvem e a assinatura precisam de conexão.'],
       ['O Coach IA substitui um personal ou nutricionista?', 'Não. O Coach IA é um apoio: tira dúvidas e sugere treinos com base na sua ficha, mas pode errar. Confira sempre as sugestões e procure um profissional habilitado, principalmente se você tem lesões ou condições de saúde.'],
@@ -103,7 +104,7 @@ export default {
       nutrition: { title: 'Nutrição', lead: 'Três abas: Dieta, Água e Suplementos.' },
       profile: { title: 'Perfil e evolução', lead: 'Tudo o que você já treinou, em números, gráficos e conquistas.' },
       settings: { title: 'Configurações', lead: 'Conta, backup, ficha do atleta, lembretes, tema e idioma. Abra pela engrenagem no topo do Perfil.' },
-      pro: { title: 'Attos PRO', lead: 'O plano opcional que libera o Coach IA sem limite e a dieta ajustada pela IA.' },
+      pro: { title: 'Attos PRO', lead: 'O plano opcional com até 30 mensagens por dia com o Coach IA, a leitura de cada ficha nova e a dieta ajustada pela IA.' },
     },
     steps: {
       'start.welcome': {
@@ -296,7 +297,7 @@ export default {
           'Toque numa das sugestões da tela inicial ou escreva sua pergunta no campo de baixo.',
           'Toque na seta para enviar. A resposta aparece aos poucos; enquanto isso, o botão vira um quadrado que para a resposta.',
           'Abaixo de cada resposta há três ações: copiar o texto, gerar de novo e reportar.',
-          'O contador abaixo do título mostra quantas mensagens restam hoje no plano grátis: são 5 por dia.',
+          'O contador abaixo do título mostra quantas mensagens restam hoje no plano grátis: é 1 por dia (no PRO, até 30).',
         ],
         tip: 'O Coach IA pode errar. Use as respostas como apoio e toque na bandeira para reportar uma resposta errada ou inadequada. Uma resposta que você parou no meio não gasta mensagem.',
       },
@@ -501,7 +502,7 @@ export default {
 
       'pro.plans': {
         title: 'Conheça e assine o Attos PRO',
-        text: 'Registrar treinos continua grátis para sempre. O PRO libera o Coach IA sem limite de mensagens e a dieta ajustada pela IA.',
+        text: 'Registrar treinos é grátis. O PRO dá até 30 mensagens por dia com o Coach IA, a leitura de cada ficha nova (até 3 fotos por dia) e a dieta ajustada pela IA.',
         how: [
           'Em Configurações, toque em <b>Conhecer o PRO</b>. A mesma tela abre quando você toca num recurso PRO.',
           'Compare as colunas <b>Grátis</b> e <b>PRO</b>.',

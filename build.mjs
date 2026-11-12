@@ -16,6 +16,14 @@ const SITE = {
   privacy: 'privacidade@attosfit.com',
   base: 'https://attosfit.com/',
 };
+// Perfis da Attos no rodapé (marketing, 12/11/2026): sem origem, porque levam ao perfil e não à loja
+const SOCIAL = [
+  ['Instagram', 'https://www.instagram.com/attosapp'],
+  ['TikTok', 'https://www.tiktok.com/@attosapp'],
+  ['YouTube', 'https://www.youtube.com/@attosapp'],
+  ['Facebook', 'https://www.facebook.com/attosapp'],
+  ['Threads', 'https://www.threads.com/@attosapp'],
+];
 const LANGS = [
   { code: 'pt-BR', dir: '', short: 'PT', content: pt },
   { code: 'es', dir: 'es/', short: 'ES', content: es },
@@ -131,6 +139,7 @@ ${body}
       <a href="${link('terms.html')}">${c.legal.terms.short}</a>
       <a href="${link('legal.html')}#delete">${c.legal.hub.deleteShort}</a>
       <a href="mailto:${SITE.support}">${c.foot.contact}</a>
+      ${SOCIAL.map(([name, url]) => `<a href="${url}" target="_blank" rel="noopener">${name}</a>`).join(' ')}
     </nav>
   </div>
 </footer>

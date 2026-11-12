@@ -15,7 +15,7 @@ export default {
     desc: 'Registra tus entrenamientos de pesas, sigue tus cargas y récords, cuida tu dieta y tu hidratación y resuelve dudas con el Coach IA. En español, portugués e inglés.',
     eyebrow: 'App de entrenamiento para Android',
     h1: 'Tu entrenamiento en la mano, del calentamiento al récord.',
-    lead: 'Attos arma tus entrenamientos a partir de seis preguntas, registra cada serie en el gimnasio y te muestra tu progreso. Registrar entrenamientos es gratis, para siempre.',
+    lead: 'Attos arma tus entrenamientos a partir de seis preguntas, registra cada serie en el gimnasio y te muestra tu progreso. Registrar entrenamientos es gratis.',
     ctaGuide: 'Ver cómo funciona',
     facts: [['101', 'ejercicios con instrucciones'], ['3', 'idiomas: español, portugués e inglés'], ['Gratis', 'para registrar entrenamientos']],
     featuresTitle: 'Pensada para lo que pasa dentro del gimnasio',
@@ -37,7 +37,7 @@ export default {
         chapter: 'coach', shot: 'coach-workout', more: 'Cómo usar el Coach IA',
         title: 'Un coach que conoce tu perfil',
         text: 'El Coach IA responde dudas de entrenamiento y alimentación tomando en cuenta tu objetivo, tu nivel y tus limitaciones. Y arma entrenamientos que entran a la app con un toque.',
-        ticks: ['Pide un entrenamiento por escrito y guárdalo en Mis entrenamientos', 'Toma una foto de la rutina en papel del gimnasio y deja que la IA la digitalice', '5 mensajes al día en el plan gratis'],
+        ticks: ['Pide un entrenamiento por escrito y guárdalo en Mis entrenamientos', 'Toma una foto de la rutina en papel del gimnasio y deja que la IA la digitalice', 'En el plan gratis: 1 mensaje al día y la primera lectura de la rutina'],
       },
       {
         chapter: 'nutrition', shot: 'diet', more: 'Cómo usar Nutrición',
@@ -64,20 +64,21 @@ export default {
     ],
     plans: {
       title: 'Gratis y Attos PRO',
-      lead: 'Registrar entrenamientos sigue siendo gratis para siempre. PRO desbloquea el Coach IA sin límite y la dieta ajustada por la IA.',
+      lead: 'Registrar entrenamientos es gratis. PRO da hasta 30 mensajes al día con el Coach IA, la lectura de cada rutina nueva (hasta 3 fotos al día) y la dieta ajustada por la IA.',
       cols: ['Función', 'Gratis', 'PRO'], yes: 'incluido', no: 'no incluido',
       rows: [
         ['Registrar entrenamientos', true, true],
         ['Récords, 1RM y progreso', true, true],
         ['Copia en la nube', true, true],
-        ['Coach IA', '5 al día', 'ilimitado'],
+        ['Coach IA', '1 al día', '30 al día'],
+        ['Lectura de la rutina por foto', 'la 1.ª', '3 al día'],
         ['Dieta ajustada por la IA', false, true],
       ],
       note: 'El precio del plan mensual y del anual aparece en la app y viene de Google Play. La suscripción se renueva automáticamente y puedes cancelarla cuando quieras en Google Play.',
     },
     faqTitle: 'Preguntas frecuentes',
     faq: [
-      ['¿Attos es gratis?', 'Sí. Crear entrenamientos, registrar series, ver el historial, los récords y los logros y usar la copia en la nube es gratis. El plan Attos PRO es opcional y desbloquea el Coach IA sin límite de mensajes y la dieta ajustada por la IA.'],
+      ['¿Attos es gratis?', 'Sí. Crear entrenamientos, registrar series, ver el historial, los récords y los logros y usar la copia en la nube es gratis. La primera lectura de la rutina por foto también. Attos PRO es opcional: hasta 30 mensajes al día con el Coach IA, la lectura de cada rutina nueva (hasta 3 fotos al día) y la dieta ajustada por la IA. Si nunca te suscribiste, tienes 7 días gratis.'],
       ['¿Necesito crear una cuenta?', 'No. Puedes empezar sin cuenta y tus datos quedan guardados en el dispositivo. Iniciar sesión con Google sirve para tener copia en la nube y recuperar todo al cambiar de teléfono.'],
       ['¿Funciona sin internet?', 'Registrar entrenamientos, agua, dieta y suplementos funciona sin internet. El Coach IA, la copia en la nube y la suscripción necesitan conexión.'],
       ['¿El Coach IA reemplaza a un entrenador o a un nutricionista?', 'No. El Coach IA es un apoyo: resuelve dudas y sugiere entrenamientos según tu perfil, pero puede equivocarse. Revisa siempre las sugerencias y busca a un profesional calificado, sobre todo si tienes lesiones o condiciones de salud.'],
@@ -103,7 +104,7 @@ export default {
       nutrition: { title: 'Nutrición', lead: 'Tres pestañas: Dieta, Agua y Suplementos.' },
       profile: { title: 'Perfil y progreso', lead: 'Todo lo que ya entrenaste, en números, gráficos y logros.' },
       settings: { title: 'Configuración', lead: 'Cuenta, copia en la nube, perfil de atleta, recordatorios, tema e idioma. Ábrela con el engranaje, arriba en el Perfil.' },
-      pro: { title: 'Attos PRO', lead: 'El plan opcional que desbloquea el Coach IA sin límite y la dieta ajustada por la IA.' },
+      pro: { title: 'Attos PRO', lead: 'El plan opcional con hasta 30 mensajes al día con el Coach IA, la lectura de cada rutina nueva y la dieta ajustada por la IA.' },
     },
     steps: {
       'start.welcome': {
@@ -296,7 +297,7 @@ export default {
           'Toca una de las sugerencias de la pantalla inicial o escribe tu pregunta en el campo de abajo.',
           'Toca la flecha para enviar. La respuesta aparece poco a poco; mientras tanto, el botón se convierte en un cuadrado que detiene la respuesta.',
           'Debajo de cada respuesta hay tres acciones: copiar el texto, generar de nuevo y reportar.',
-          'El contador bajo el título muestra cuántos mensajes te quedan hoy en el plan gratis: son 5 al día.',
+          'El contador bajo el título muestra cuántos mensajes te quedan hoy en el plan gratis: es 1 al día (en PRO, hasta 30).',
         ],
         tip: 'El Coach IA puede equivocarse. Usa las respuestas como apoyo y toca la bandera para reportar una respuesta incorrecta o inapropiada. Una respuesta que detienes a la mitad no gasta mensaje.',
       },
@@ -501,7 +502,7 @@ export default {
 
       'pro.plans': {
         title: 'Conoce Attos PRO y suscríbete',
-        text: 'Registrar entrenamientos sigue siendo gratis para siempre. PRO desbloquea el Coach IA sin límite de mensajes y la dieta ajustada por la IA.',
+        text: 'Registrar entrenamientos es gratis. PRO da hasta 30 mensajes al día con el Coach IA, la lectura de cada rutina nueva (hasta 3 fotos al día) y la dieta ajustada por la IA.',
         how: [
           'En Configuración, toca <b>Conocer PRO</b>. La misma pantalla abre cuando tocas una función PRO.',
           'Compara las columnas <b>Gratis</b> y <b>PRO</b>.',

@@ -15,7 +15,7 @@ export default {
     desc: 'Log your strength workouts, track weights and personal records, keep up with diet and water, and ask AI Coach your questions. In English, Portuguese and Spanish.',
     eyebrow: 'Workout app for Android',
     h1: 'Your workout in your hand, from warm-up to PR.',
-    lead: 'Attos builds your workouts from six questions, logs every set at the gym and shows your progress. Logging workouts is free, forever.',
+    lead: 'Attos builds your workouts from six questions, logs every set at the gym and shows your progress. Logging workouts is free.',
     ctaGuide: 'See how it works',
     facts: [['101', 'exercises with instructions'], ['3', 'languages: English, Portuguese, Spanish'], ['Free', 'to log workouts']],
     featuresTitle: 'Built for what happens inside the gym',
@@ -37,7 +37,7 @@ export default {
         chapter: 'coach', shot: 'coach-workout', more: 'How to use AI Coach',
         title: 'A coach that knows your profile',
         text: 'AI Coach answers training and nutrition questions with your goal, level and limitations in mind. It also builds workouts that land in the app with one tap.',
-        ticks: ['Ask for a workout in plain words and save it to My workouts', 'Take a photo of your paper routine and let AI digitize it', '5 messages a day on the free plan'],
+        ticks: ['Ask for a workout in plain words and save it to My workouts', 'Take a photo of your paper routine and let AI digitize it', 'On the free plan: 1 message a day and your first routine scan'],
       },
       {
         chapter: 'nutrition', shot: 'diet', more: 'How to use Nutrition',
@@ -64,20 +64,21 @@ export default {
     ],
     plans: {
       title: 'Free and Attos PRO',
-      lead: 'Logging workouts stays free forever. PRO unlocks unlimited AI Coach and an AI-adjusted diet.',
+      lead: 'Logging workouts is free. PRO gives you up to 30 AI Coach messages a day, a scan of every new routine (up to 3 photos a day) and an AI-adjusted diet.',
       cols: ['Feature', 'Free', 'PRO'], yes: 'included', no: 'not included',
       rows: [
         ['Log workouts', true, true],
         ['Records, 1RM and progress', true, true],
         ['Cloud backup', true, true],
-        ['AI Coach', '5 per day', 'unlimited'],
+        ['AI Coach', '1 per day', '30 per day'],
+        ['Routine scan by photo', 'the 1st', '3 per day'],
         ['AI-adjusted diet', false, true],
       ],
       note: 'The monthly and yearly prices are shown in the app and come from Google Play. The subscription renews automatically and you can cancel it any time in Google Play.',
     },
     faqTitle: 'Frequently asked questions',
     faq: [
-      ['Is Attos free?', 'Yes. Creating workouts, logging sets, viewing history, records and achievements, and using cloud backup are free. The Attos PRO plan is optional and unlocks unlimited AI Coach messages and an AI-adjusted diet.'],
+      ['Is Attos free?', 'Yes. Creating workouts, logging sets, viewing history, records and achievements, and using cloud backup are free. Your first routine scan by photo is free too. Attos PRO is optional: up to 30 AI Coach messages a day, a scan of every new routine (up to 3 photos a day) and an AI-adjusted diet. If you have never subscribed, you get 7 days free.'],
       ['Do I need an account?', 'No. You can start without an account and your data stays on the device. Signing in with Google gives you cloud backup, so you can recover everything when you switch phones.'],
       ['Does it work offline?', 'Logging workouts, water, diet and supplements works offline. AI Coach, cloud backup and the subscription need a connection.'],
       ['Does AI Coach replace a trainer or a dietitian?', 'No. AI Coach is a support tool: it answers questions and suggests workouts based on your profile, but it can make mistakes. Always check its suggestions and see a qualified professional, especially if you have injuries or health conditions.'],
@@ -103,7 +104,7 @@ export default {
       nutrition: { title: 'Nutrition', lead: 'Three tabs: Diet, Water and Supplements.' },
       profile: { title: 'Profile and progress', lead: 'Everything you have trained, in numbers, charts and achievements.' },
       settings: { title: 'Settings', lead: 'Account, backup, athlete profile, reminders, theme and language. Open it with the gear at the top of Profile.' },
-      pro: { title: 'Attos PRO', lead: 'The optional plan that unlocks unlimited AI Coach and an AI-adjusted diet.' },
+      pro: { title: 'Attos PRO', lead: 'The optional plan with up to 30 AI Coach messages a day, a scan of every new routine and an AI-adjusted diet.' },
     },
     steps: {
       'start.welcome': {
@@ -296,7 +297,7 @@ export default {
           'Tap one of the suggestions on the start screen, or type your question in the field at the bottom.',
           'Tap the arrow to send. The answer appears as it is written; meanwhile the button turns into a square that stops the answer.',
           'Under each answer there are three actions: copy the text, regenerate and report.',
-          'The counter under the title shows how many messages you have left today on the free plan: 5 a day.',
+          'The counter under the title shows how many messages you have left today on the free plan: 1 a day (up to 30 on PRO).',
         ],
         tip: 'AI Coach can make mistakes. Use its answers as support and tap the flag to report an answer that looks wrong or inappropriate. An answer you stop midway does not use up a message.',
       },
@@ -501,7 +502,7 @@ export default {
 
       'pro.plans': {
         title: 'Explore and subscribe to Attos PRO',
-        text: 'Logging workouts stays free forever. PRO unlocks unlimited AI Coach messages and an AI-adjusted diet.',
+        text: 'Logging workouts is free. PRO gives you up to 30 AI Coach messages a day, a scan of every new routine (up to 3 photos a day) and an AI-adjusted diet.',
         how: [
           'In Settings, tap <b>Explore PRO</b>. The same screen opens when you tap a PRO feature.',
           'Compare the <b>Free</b> and <b>PRO</b> columns.',
