@@ -230,6 +230,10 @@ const SHORT_LINKS = [
   ['threads-ficha', 'threads', 'post', 'perfil', 'video-ficha'],
   ['youtube', 'youtube', 'canal', 'perfil'],
   ['youtube-ficha', 'youtube', 'short', 'perfil', 'video-ficha'],
+  // vídeo 04 (onboarding da ficha), 12/11/2026
+  ['threads-onboarding-ficha', 'threads', 'post', 'onboarding-ficha', 'video-04'],
+  ['youtube-onboarding-ficha', 'youtube', 'short', 'onboarding-ficha', 'video-04'],
+  ['facebook-onboarding-ficha', 'facebook', 'reels', 'onboarding-ficha', 'video-04'],
 ];
 
 function redirectsFile() {
