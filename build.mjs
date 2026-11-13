@@ -1,4 +1,4 @@
-// Gera o site estático (GitHub Pages) a partir de content/*.mjs.
+// Gera o site estático (Cloudflare, Worker attos-site) a partir de content/*.mjs.
 // Uso: node build.mjs
 // Português fica na raiz (as URLs antigas continuam valendo); espanhol em /es e inglês em /en.
 import fs from 'node:fs';
@@ -243,6 +243,8 @@ const SHORT_LINKS = [
   ['threads-onboarding-ficha', 'threads', 'post', 'onboarding-ficha', 'video-04'],
   ['youtube-onboarding-ficha', 'youtube', 'short', 'onboarding-ficha', 'video-04'],
   ['facebook-onboarding-ficha', 'facebook', 'reels', 'onboarding-ficha', 'video-04'],
+  // Meta, campanha Teste Pagamento 1013 (Tráfego para Site, 302 direto para a loja), 12/11/2026
+  ['meta-teste-pagamento-video', 'meta', 'paid', 'teste-pagamento-1013', 'video-onboarding-ficha'],
 ];
 
 function redirectsFile() {
