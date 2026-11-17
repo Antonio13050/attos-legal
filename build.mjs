@@ -245,6 +245,15 @@ const SHORT_LINKS = [
   ['facebook-onboarding-ficha', 'facebook', 'reels', 'onboarding-ficha', 'video-04'],
   // Meta, campanha Teste Pagamento 1013 (Tráfego para Site, 302 direto para a loja), 12/11/2026
   ['meta-teste-pagamento-video', 'meta', 'paid', 'teste-pagamento-1013', 'video-onboarding-ficha'],
+  // Instagram, plano orgânico de 16 a 29/11 (especialista-conteudo, 15/11/2026): instagram / reels|post / <conteúdo> / perfil
+  ['instagram-supino-ultima-vez', 'instagram', 'reels', 'supino-ultima-vez', 'perfil'],
+  ['instagram-ficha-amassada', 'instagram', 'reels', 'ficha-amassada', 'perfil'],
+  ['instagram-carrossel-ficha', 'instagram', 'post', 'carrossel-ficha', 'perfil'],
+  ['instagram-letra-corrida', 'instagram', 'reels', 'letra-corrida', 'perfil'],
+  ['instagram-ficha-molhada', 'instagram', 'reels', 'ficha-molhada', 'perfil'],
+  ['instagram-agachamento-ultima-vez', 'instagram', 'reels', 'agachamento-ultima-vez', 'perfil'],
+  ['instagram-abreviacoes', 'instagram', 'reels', 'abreviacoes', 'perfil'],
+  ['instagram-siglas-ficha', 'instagram', 'post', 'siglas-ficha', 'perfil'],
 ];
 
 function redirectsFile() {
